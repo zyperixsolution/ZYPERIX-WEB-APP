@@ -1,0 +1,6 @@
+{
+  "name": "Zyperix Dashboard",
+  "description": "The official client dashboard app for Zyperix Solutions. Seamlessly monitor services, manage digital tools, and communicate with Zyperix developers from your Android device.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
